@@ -47,7 +47,7 @@ object SessionRunLiveActivity {
                 .setRequestPromotedOngoing(!ended)
                 .setContentTitle(run.title)
                 .setContentText(run.status)
-                .setShortCriticalText(if (run.isCounting) null else run.shortStatus)
+                .setShortCriticalText(run.shortStatus)
                 .setWhen(run.startedAt.toEpochMilli())
                 .setShowWhen(run.isCounting)
                 .setUsesChronometer(run.isCounting)
